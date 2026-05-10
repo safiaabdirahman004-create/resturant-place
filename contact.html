@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sugar & Silk Bakery | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Contact page header with navigation and logo -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Sugar & Silk</a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" aria-label="Open navigation menu">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Contact hero: invitation to connect and start an order -->
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-copy">
+        <span class="eyebrow">Let's Make Life Sweeter</span>
+        <h1>Whether you're dreaming of a custom cake or just want to say hello, we'd love to hear from you.</h1>
+        <p>Stop by our boutique or send us a message for event inquiries, tastings, and custom dessert orders.</p>
+      </div>
+    </section>
+
+    <!-- Contact section: form and location details -->
+    <section class="contact-grid container">
+      <article class="contact-form-card">
+        <h2>Send a Message</h2>
+        <form action="thankyou.html" method="get" class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your sweet name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="hello@treat.com" required>
+
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option>Inquiry about Custom Cakes</option>
+            <option>Event Catering Request</option>
+            <option>Gift Order</option>
+            <option>General Question</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us about your sweet cravings..." required></textarea>
+
+          <button type="submit" class="button button-primary">Send Treat</button>
+        </form>
+      </article>
+
+      <aside class="contact-details">
+        <div class="contact-card">
+          <h3>Get in Touch</h3>
+          <p>Our Boutique<br>123 Sweet St, Candy Lane,<br>Confectionery City, 90210</p>
+          <p>Phone: <a href="tel:+252611020345">+252 (611) 020-345</a></p>
+          <p>Email: <a href="mailto:hello@sugarandsilk.com">hello@sugarandsilk.com</a></p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Opening Hours</h3>
+          <ul>
+            <li>Mon – Sat: 9:00 AM – 8:00 PM</li>
+            <li>Sunday: 10:00 AM – 4:00 PM</li>
+            <li>Holidays: See Instagram</li>
+          </ul>
+        </div>
+
+        <div class="contact-card map-card">
+          <h3>Find Us Here</h3>
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Map marker showing bakery location">
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Footer section: hours, address, and contact links -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-footer">Sugar & Silk</p>
+        <p>Crafting small-batch pastries and unforgettable dessert experiences with love and precision.</p>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <address>
+          123 Sweet St, Candy Lane<br>
+          Confectionery City, 90210
+        </address>
+        <p>Mon–Sat: 9:00 AM – 8:00 PM</p>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul class="footer-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Pinterest</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sugar & Silk Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
