@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.header{
+    background-color: green;
+    color: white;
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    justify-content: space-around;
+    display: flex;
+     align-items: center;
+}
+
+.header ul{
+    list-style: none;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+}
